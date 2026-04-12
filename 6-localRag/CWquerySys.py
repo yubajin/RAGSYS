@@ -34,7 +34,7 @@ def extract_text_from_pdf(filename, page_numbers=None, min_line_length=1):
                 # print(element.get_text())
                 # 将换行和空格去掉
                 full_text += element.get_text().replace("\n", "").replace(" ", "")
-                # print(full_text)
+                print(full_text)
     # print(full_text)
     if full_text:
         # 调用切割函数
